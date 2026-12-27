@@ -1,0 +1,6 @@
+{
+  "name": "OneFris DataLab",
+  "description": "AI-powered data analytics platform by OneFris Data Solutions for importing, cleaning, analyzing, visualizing, and reporting data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
